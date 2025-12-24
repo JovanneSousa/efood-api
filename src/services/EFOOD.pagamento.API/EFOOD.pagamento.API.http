@@ -1,0 +1,6 @@
+@EFOOD.pagamento.API_HostAddress = http://localhost:5200
+
+GET {{EFOOD.pagamento.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

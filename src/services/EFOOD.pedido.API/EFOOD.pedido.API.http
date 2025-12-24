@@ -1,0 +1,6 @@
+@EFOOD.pedido.API_HostAddress = http://localhost:5107
+
+GET {{EFOOD.pedido.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
